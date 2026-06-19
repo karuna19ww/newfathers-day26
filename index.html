@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Father's Day ❤️</title>
+
+<style>
+
+body{
+    background:#f5efe6;
+    text-align:center;
+    font-family:monospace;
+    margin:0;
+    padding:40px;
+}
+
+h1{
+    font-size:50px;
+    color:#3a1f12;
+}
+
+.image-box{
+    margin-top:30px;
+}
+
+img{
+
+    width:350px;
+
+    image-rendering:pixelated;
+    image-rendering:crisp-edges;
+
+    border:8px solid #3a1f12;
+
+    border-radius:20px;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+
+}
+
+.quote{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+    color:#4b2a1c;
+
+}
+
+button{
+
+    margin-top:30px;
+
+    padding:15px 30px;
+
+    font-size:22px;
+
+    background:#e74c3c;
+
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+#message{
+
+    margin-top:30px;
+
+    font-size:28px;
+
+    color:#3a1f12;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>❤️ HAPPY FATHER'S DAY ❤️</h1>
+
+<div class="image-box">
+
+<img src="dad.jpg" alt="Dad">
+
+</div>
+
+<p class="quote">
+
+"You held the steering wheel then.<br>
+You've been guiding me ever since."
+
+</p>
+
+<button onclick="showLove()">
+
+❤️ SHOW SOME LOVE
+
+</button>
+
+<p id="message"></p>
+
+<script>
+
+function showLove(){
+
+document.getElementById("message").innerHTML=
+
+"❤️ Thank you for being my hero, my guide, and my biggest supporter. ❤️";
+
+}
+
+</script>
+
+</body>
+
+</html>
