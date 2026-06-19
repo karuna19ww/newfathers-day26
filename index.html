@@ -1,90 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Happy Father's Day ❤️</title>
 
 <style>
 
 body{
-    background:#f5efe6;
-    text-align:center;
-    font-family:monospace;
-    margin:0;
-    padding:40px;
+text-align:center;
+background:#f5efe6;
+font-family:Arial,sans-serif;
+padding:40px;
 }
 
 h1{
-    font-size:50px;
-    color:#3a1f12;
-}
-
-.image-box{
-    margin-top:30px;
+color:#5a2d0c;
 }
 
 img{
-
-    width:350px;
-
-    image-rendering:pixelated;
-    image-rendering:crisp-edges;
-
-    border:8px solid #3a1f12;
-
-    border-radius:20px;
-
-    box-shadow:0 0 20px rgba(0,0,0,0.3);
-
-}
-
-.quote{
-
-    margin-top:25px;
-
-    font-size:28px;
-
-    color:#4b2a1c;
-
+width:350px;
+image-rendering:pixelated;
+border:8px solid #5a2d0c;
+border-radius:20px;
 }
 
 button{
-
-    margin-top:30px;
-
-    padding:15px 30px;
-
-    font-size:22px;
-
-    background:#e74c3c;
-
-    color:white;
-
-    border:none;
-
-    border-radius:15px;
-
-    cursor:pointer;
-
+padding:12px 25px;
+font-size:20px;
+background:#e74c3c;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin-top:20px;
 }
 
-button:hover{
-
-    transform:scale(1.05);
-
-}
-
-#message{
-
-    margin-top:30px;
-
-    font-size:28px;
-
-    color:#3a1f12;
-
+#msg{
+margin-top:20px;
+font-size:24px;
 }
 
 </style>
@@ -93,41 +45,31 @@ button:hover{
 
 <body>
 
-<h1>❤️ HAPPY FATHER'S DAY ❤️</h1>
+<h1>❤️ Happy Father's Day ❤️</h1>
 
-<div class="image-box">
+<img src="./dad.jpg" alt="Dad">
 
-<img src="dad.jpg" alt="Dad">
-
-</div>
-
-<p class="quote">
-
-"You held the steering wheel then.<br>
-You've been guiding me ever since."
-
+<p>
+You held the steering wheel then.<br>
+You've been guiding me ever since.
 </p>
 
-<button onclick="showLove()">
-
-❤️ SHOW SOME LOVE
-
+<button onclick="showMsg()">
+❤️ Show Some Love
 </button>
 
-<p id="message"></p>
+<p id="msg"></p>
 
 <script>
 
-function showLove(){
+function showMsg(){
 
-document.getElementById("message").innerHTML=
-
-"❤️ Thank you for being my hero, my guide, and my biggest supporter. ❤️";
+document.getElementById("msg").innerHTML =
+"Thank you for being my hero ❤️";
 
 }
 
 </script>
 
 </body>
-
 </html>
